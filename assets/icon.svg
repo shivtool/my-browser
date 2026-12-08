@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="background" x1="52" y1="40" x2="450" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172554"/>
+      <stop offset=".52" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="84" y1="210" x2="430" y2="345" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67e8f9"/>
+      <stop offset=".52" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="letter" x1="190" y1="145" x2="330" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <filter id="shadow" x="125" y="106" width="262" height="307" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="118" fill="url(#background)"/>
+  <rect x="17" y="17" width="478" height="478" rx="117" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>
+  <circle cx="256" cy="256" r="172" fill="#818cf8" fill-opacity=".08"/>
+  <ellipse cx="256" cy="270" rx="181" ry="73" transform="rotate(-24 256 270)" fill="none" stroke="url(#orbit)" stroke-opacity=".25" stroke-width="25"/>
+  <text x="256" y="354" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="292" font-weight="700" letter-spacing="-18" fill="#38bdf8" fill-opacity=".34" filter="url(#shadow)">S</text>
+  <text x="256" y="354" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="292" font-weight="700" letter-spacing="-18" fill="url(#letter)">S</text>
+  <ellipse cx="256" cy="270" rx="181" ry="73" transform="rotate(-24 256 270)" fill="none" stroke="url(#orbit)" stroke-width="9"/>
+  <circle cx="421" cy="204" r="12" fill="#a5f3fc"/>
+  <circle cx="421" cy="204" r="20" fill="#67e8f9" fill-opacity=".2"/>
+</svg>

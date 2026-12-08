@@ -1,0 +1,53 @@
+{
+  "name": "my-browser",
+  "version": "1.0.5",
+  "description": "Custom Chromium-based Browser built with Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.0.12"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  },
+  "build": {
+    "appId": "com.shiv.browser",
+    "productName": "Shiv Browser",
+    "publish": {
+      "provider": "github",
+      "owner": "shivtool",
+      "repo": "my-browser",
+      "releaseType": "release"
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "!dist/**",
+      "!.dist/**",
+      "!dist-*/**"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Shiv Browser",
+      "uninstallDisplayName": "Shiv Browser",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}
