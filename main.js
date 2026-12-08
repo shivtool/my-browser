@@ -264,6 +264,7 @@ app.on('web-contents-created', (_, contents) => {
 
   const chromeVersion = process.versions.chrome;
   const userAgent = contents.getUserAgent()
+    .replace(/\smy-browser\/[^\s]+/, '')
     .replace(/Chrome\/[\d.]+/, 'Chrome/' + chromeVersion)
     .replace(/\sElectron\/[^\s]+/, '');
   contents.setUserAgent(userAgent);
